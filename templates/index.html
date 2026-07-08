@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Rating Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero" aria-labelledby="app-title">
+            <div class="hero__content">
+                <p class="eyebrow">The Great Coffee</p>
+                <h1 id="app-title">Coffee Rating Application</h1>
+                <p class="hero__copy">
+                    Vote for your favorite brews and watch the leaderboard update instantly.
+                </p>
+            </div>
+            <div class="hero__stats" aria-live="polite">
+                <span class="stats-label">Total Votes</span>
+                <strong id="total-votes">0</strong>
+            </div>
+        </section>
+
+        <section class="dashboard" aria-label="Coffee voting dashboard">
+            <div class="toolbar">
+                <div>
+                    <h2>Featured Coffees</h2>
+                    <p>Fresh picks from espresso classics to smooth cold brews.</p>
+                </div>
+                <div id="status-message" class="status-message" role="status" aria-live="polite">
+                    Loading coffees...
+                </div>
+            </div>
+
+            <div id="coffee-grid" class="coffee-grid" aria-busy="true"></div>
+        </section>
+    </main>
+
+    <template id="coffee-card-template">
+        <article class="coffee-card">
+            <div class="coffee-card__image-wrap">
+                <img class="coffee-card__image" alt="" loading="lazy">
+            </div>
+            <div class="coffee-card__body">
+                <div class="coffee-card__text">
+                    <h3></h3>
+                    <p></p>
+                </div>
+                <div class="coffee-card__footer">
+                    <span class="vote-count">
+                        <span class="vote-count__number">0</span>
+                        <span class="vote-count__label">votes</span>
+                    </span>
+                    <button class="vote-button" type="button" aria-label="">
+                        <span aria-hidden="true">+</span>
+                    </button>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

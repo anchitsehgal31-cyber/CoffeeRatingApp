@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Cold brew over ice">
+  <rect width="640" height="480" fill="#d7ece7"/><circle cx="125" cy="102" r="130" fill="#6f4528" opacity=".16"/>
+  <g transform="translate(214 60)">
+    <path d="M34 26h220l-26 356H62z" fill="#f9f1e6" stroke="#352216" stroke-width="10"/>
+    <path d="M58 154h171l-16 196H75z" fill="#4f2b1b"/>
+    <g fill="#f7ead6" opacity=".8"><rect x="83" y="172" width="44" height="44" rx="8" transform="rotate(12 105 194)"/><rect x="155" y="198" width="46" height="46" rx="8" transform="rotate(-18 178 221)"/><rect x="116" y="260" width="48" height="48" rx="8" transform="rotate(8 140 284)"/></g>
+    <path d="M74 76h140" stroke="#6f4528" stroke-width="16" stroke-linecap="round"/>
+  </g>
+</svg>

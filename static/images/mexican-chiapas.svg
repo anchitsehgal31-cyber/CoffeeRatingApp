@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Mexican Chiapas coffee beans">
+  <rect width="640" height="480" fill="#f0c984"/><path d="M0 330c110-80 225-78 345 0s220 82 295 20v130H0z" fill="#8f542d" opacity=".35"/>
+  <g transform="translate(145 88)" fill="#70381f" stroke="#2a140a" stroke-width="8">
+    <ellipse cx="86" cy="126" rx="70" ry="106" transform="rotate(-68 86 126)"/><path d="M2 174c54-46 111-69 174-69" fill="none" stroke="#d8a163" stroke-width="10"/>
+    <ellipse cx="246" cy="132" rx="72" ry="108" transform="rotate(48 246 132)"/><path d="M171 69c57 31 93 78 110 142" fill="none" stroke="#d8a163" stroke-width="10"/>
+    <ellipse cx="178" cy="258" rx="77" ry="112" transform="rotate(-10 178 258)"/><path d="M167 151c30 66 35 129 14 188" fill="none" stroke="#d8a163" stroke-width="10"/>
+  </g>
+</svg>

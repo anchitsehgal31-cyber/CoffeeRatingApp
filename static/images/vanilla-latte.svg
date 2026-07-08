@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Vanilla latte cup with latte art">
+  <rect width="640" height="480" fill="#f7ead6"/><circle cx="505" cy="100" r="150" fill="#c98a4c" opacity=".22"/>
+  <g transform="translate(130 110)">
+    <ellipse cx="180" cy="236" rx="175" ry="34" fill="#352216" opacity=".22"/>
+    <path d="M48 36h310l-38 194c-8 40-43 68-85 68H170c-42 0-77-28-85-68z" fill="#d09a5d"/>
+    <path d="M364 82c70 0 82 110 8 124-26 5-48-10-54-34l22-22c5 20 22 32 41 22 35-19 24-67-13-66z" fill="none" stroke="#8f542d" stroke-width="20" stroke-linecap="round"/>
+    <ellipse cx="203" cy="36" rx="155" ry="42" fill="#fff6e8"/>
+    <path d="M128 33c42 38 92 38 148 0M156 25c24 20 50 20 78 0" fill="none" stroke="#c98a4c" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

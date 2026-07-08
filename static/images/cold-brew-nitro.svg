@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Nitro cold brew glass">
+  <rect width="640" height="480" fill="#ead3b4"/><circle cx="475" cy="115" r="125" fill="#8f542d" opacity=".24"/>
+  <g transform="translate(215 58)">
+    <path d="M40 40h210l-28 340H68z" fill="#2b1810" stroke="#fff6e8" stroke-width="12"/>
+    <path d="M57 74h176l-18 74H75z" fill="#f7ead6"/><path d="M74 154h139l-17 196H92z" fill="#5b301c"/>
+    <g fill="#d7a160" opacity=".65"><circle cx="108" cy="190" r="8"/><circle cx="162" cy="218" r="6"/><circle cx="130" cy="268" r="7"/><circle cx="180" cy="304" r="5"/></g>
+  </g>
+</svg>

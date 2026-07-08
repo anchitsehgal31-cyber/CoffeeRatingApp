@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Flat white coffee cup">
+  <rect width="640" height="480" fill="#efe4d3"/><circle cx="508" cy="110" r="145" fill="#224a4a" opacity=".22"/>
+  <g transform="translate(128 120)">
+    <ellipse cx="192" cy="230" rx="180" ry="32" fill="#352216" opacity=".18"/>
+    <path d="M58 38h292l-31 168c-8 43-46 74-91 74h-48c-45 0-83-31-91-74z" fill="#fffaf2" stroke="#6f4528" stroke-width="10"/>
+    <ellipse cx="204" cy="38" rx="146" ry="40" fill="#e7c7a0" stroke="#6f4528" stroke-width="10"/>
+    <path d="M128 39c44-30 96-30 148 0c-43 28-94 28-148 0z" fill="#fff6e8"/>
+  </g>
+</svg>

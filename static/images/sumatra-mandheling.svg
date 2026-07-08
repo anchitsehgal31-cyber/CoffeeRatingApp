@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Sumatra Mandheling dark roast beans">
+  <rect width="640" height="480" fill="#d8b07c"/><rect y="320" width="640" height="160" fill="#6f4528" opacity=".3"/><circle cx="140" cy="110" r="110" fill="#352216" opacity=".18"/>
+  <g transform="translate(116 90)" fill="#4a2416" stroke="#1d0f09" stroke-width="8">
+    <ellipse cx="95" cy="92" rx="76" ry="116" transform="rotate(62 95 92)"/><path d="M5 52c58 15 107 48 149 96" fill="none" stroke="#a56a3a" stroke-width="10"/>
+    <ellipse cx="258" cy="120" rx="78" ry="118" transform="rotate(-54 258 120)"/><path d="M189 200c28-66 72-110 137-139" fill="none" stroke="#a56a3a" stroke-width="10"/>
+    <ellipse cx="204" cy="258" rx="82" ry="122" transform="rotate(85 204 258)"/><path d="M82 252c72-16 138-7 199 26" fill="none" stroke="#a56a3a" stroke-width="10"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Ethiopian Yirgacheffe coffee beans">
+  <rect width="640" height="480" fill="#f3d6a8"/><circle cx="510" cy="96" r="170" fill="#c98a4c" opacity=".35"/><circle cx="108" cy="390" r="150" fill="#6f4528" opacity=".18"/>
+  <g transform="translate(148 78)" fill="#6b351d" stroke="#32170c" stroke-width="8">
+    <ellipse cx="95" cy="132" rx="70" ry="105" transform="rotate(-32 95 132)"/><path d="M76 48c30 54 38 112 20 173" fill="none" stroke="#d19a62" stroke-width="10"/>
+    <ellipse cx="230" cy="120" rx="70" ry="105" transform="rotate(28 230 120)"/><path d="M258 44c-36 48-50 104-38 171" fill="none" stroke="#d19a62" stroke-width="10"/>
+    <ellipse cx="160" cy="245" rx="78" ry="112" transform="rotate(75 160 245)"/><path d="M56 236c62-8 118 8 170 48" fill="none" stroke="#d19a62" stroke-width="10"/>
+  </g>
+</svg>
